@@ -5,14 +5,14 @@
 
 ---
 
-## 🧠 What I Build
+## What I build
 
-I architect and ship **production-grade distributed systems, AI-powered platforms, and fintech infrastructure** with 6+ years of hands-on experience.
+I'm an **AI engineer** with 6+ years in software. I build AI features that show their sources, ask before they act and get tested against known answers.
 
-- **AI & LLM Engineering:** RAG pipelines, AI agents (LangChain/LangGraph), structured-output validation, evaluation harnesses, provider gateways — achieving **93.3% precision / 87.5% recall** at 100% citation conformance
-- **Distributed Systems:** Event-driven architecture, microservices, transactional outbox, background workers (BullMQ), multi-tenant isolation, API & domain modeling
-- **Blockchain & Fintech:** Multi-chain wallets (EVM, Solana), smart contracts, idempotent payment flows, automated reconciliation, Stripe integrations
-- **Platform Engineering:** CI/CD, observability (OpenTelemetry), Kubernetes, performance tuning, security hardening
+- **AI:** RAG, agents (LangGraph, LangChain), structured outputs, evaluation and human review
+- **Backend:** TypeScript, Node.js, Python, PostgreSQL, queues and event-driven services
+- **Cloud:** AWS, Docker, Kubernetes, CI/CD, OpenTelemetry
+- **Blockchain and payments:** multi-chain wallets, Stripe and reconciliation
 
 ---
 
@@ -86,39 +86,26 @@ I architect and ship **production-grade distributed systems, AI-powered platform
 
 ---
 
-## 🚀 Featured Architecture Work
+## Featured work
 
-> **Note:** Most of my production work is in private repositories. Below are architecture deep-dives and open-source contributions that demonstrate my approach.
+Most of my production code is private, so here is how it works.
 
-### RAG Pipeline & AI Agent Architecture
-- Designed evaluation harnesses for retrieval pipelines with structured-output validation
-- Built deterministic pricing engines with <0.56% variance using schema-constrained LLM outputs
-- Implemented deny-by-default feature flags and per-capability kill switches for AI safety
+### RFPilot AI
+Turns event briefs and documents into structured proposals that a person can check.
+- Every extracted value links to the text it came from, and code rejects citations that don't exist
+- Field extraction on a synthetic test set: **93.3% precision, 87.5% recall, 100% valid citations**
+- A deterministic pricing engine, with no language model, came within 0.56% of a reference quote
+- AI features are off by default and have kill switches
 
-### Distributed Job Queue & Event-Driven Systems
-- Architected Redis-backed distributed queues (BullMQ) for wallet indexing and order fulfillment
-- Designed transactional outbox patterns for durable, at-least-once processing
-- Built real-time Socket.IO layers streaming order status and on-chain confirmations
+### Swop AI agent
+A LangGraph agent for a multi-chain wallet.
+- Common requests skip the model. For the rest, a model works out what the person wants
+- The agent can prepare a transaction, but only the person can confirm it
 
-### Multi-Chain Wallet & Fintech Infrastructure
-- Engineered secure payment flows across Stripe and crypto rails with webhook verification
-- Implemented automated reconciliation systems reducing manual billing effort by 60%
-- Architected multi-tenant isolation with row-level security and per-tenant vector stores
-
----
-
-## 📈 Impact Metrics
-
-| Metric | Result |
-|--------|--------|
-| RAG Pipeline Precision | **93.3%** |
-| RAG Pipeline Recall | **87.5%** |
-| API Response Improvement | **40% faster** under peak load |
-| Deployment Lead Time | **70% shorter** via CI/CD |
-| Environment Setup Time | **80% faster** with Docker |
-| Platform Uptime | **>99.9%** |
-| Manual Billing Reduction | **60%** via automation |
-| Pricing Engine Accuracy | **<0.56%** variance |
+### Public projects
+- [Agentic AI Glossary](https://ai-glossary.therakibul.me): 69 AI agent terms in plain English
+- [Backend Engineering](https://backend.therakibul.me): how production backends work
+- [Blockchain Field Guide](https://blockchain-demo.therakibul.me): see hashing and blocks in action
 
 ---
 
